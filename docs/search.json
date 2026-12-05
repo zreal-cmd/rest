@@ -1,0 +1,21 @@
+{
+  "articles": [
+    {
+      "path": "about.html",
+      "title": "About this site",
+      "description": "Some additional details about the website",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2026-12-05T01:15:22+00:00"
+    },
+    {
+      "path": "index.html",
+      "title": "zreal-cmd",
+      "description": "Welcome to the website. I hope you enjoy it!\n",
+      "author": [],
+      "contents": "\n\n\n\n\n\n\n",
+      "last_modified": "2026-12-05T01:15:23+00:00"
+    }
+  ],
+  "collections": []
+}
